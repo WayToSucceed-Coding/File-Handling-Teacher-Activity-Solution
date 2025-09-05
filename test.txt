@@ -1,0 +1,15 @@
+# Travel Destinations List
+1. Paris, France
+2. Tokyo, Japan
+3. New York, USA
+4. Sydney, Australia
+5. Cape Town, South Africa
+6. Rio de Janeiro, Brazil
+
+Notes for Practice:
+- Each line represents a destination with city and country.
+- Use this file to practice reading all lines, writing new destinations, or appending additional notes.
+- Try extracting just the cities or just the countries.
+- You can also add your own destinations at the end of the file.
+
+End of list.
